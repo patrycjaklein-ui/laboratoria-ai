@@ -1,0 +1,118 @@
+{
+  "opis": "Wyniki dodatkowych sprawdzeń przeprowadzonych w lab 4. Zestawienie korzysta z już uzyskanych wyników.",
+  "pliki_zrodlowe": {
+    "porownanie": "../lab3/results/comparison.json",
+    "ocena": "../lab3/results/evaluation.json",
+    "predykcje": "../lab3/results/predictions.csv",
+    "dodatkowe_proby": "../lab3/results/additional-trials.json",
+    "manifest": "../lab3/data/manifest.json",
+    "model": "../lab3/artifacts/spam-classifier.joblib"
+  },
+  "weryfikacja_zapisanej_oceny": {
+    "sha256_train_csv": "c5d3e91e9ba758b8499bc825b34ce1f8f8392c31cb7205b3e3f3f122f51444e5",
+    "sha256_validation_csv": "9f760885b9997063fd2a828acc961003acdb1e52569da9f37689ddef11dcf92f",
+    "sumy_obu_plikow_zgodne_z_manifestem": true,
+    "suma_w_raporcie_zgodna_z_validation_csv": true,
+    "predykcje_zgodne_z_id_i_etykietami_walidacji": 60,
+    "id_predykcji_obecne_w_train_csv": 0,
+    "wspolne_tresci_po_ujednoliceniu_liter_i_bialych_znakow": 0,
+    "macierz_z_predykcji_zgodna_z_raportem": true,
+    "wynik_walidacji": {
+      "wykryte_spamy": 19,
+      "przeoczone_spamy": 1,
+      "poprawnie_oznaczone_ham": 40,
+      "falszywe_alarmy": 0
+    },
+    "odtworzone_porownanie_zgodne_z_raportem": true,
+    "predykcje_zapisanego_modelu_zgodne_z_csv": true,
+    "predykcje_walidacyjne_po_treningu_w_pamieci_zgodne_z_zapisanym_modelem": true
+  },
+  "proba_oceny_na_train_csv": {
+    "opis": "Uruchomiono ścieżkę oceny z train.csv i przechwycono wyjście w pamięci, bez zapisu raportów. Wynik pokazuje, że program przyjmuje dane treningowe jako wejście oceny.",
+    "wiadomosci": 180,
+    "wykryte_spamy": 60,
+    "przeoczone_spamy": 0,
+    "poprawnie_oznaczone_ham": 120,
+    "falszywe_alarmy": 0,
+    "f1_spam": 1
+  },
+  "podobienstwo_miedzy_zbiorami": {
+    "metoda": "Dla każdej wiadomości walidacyjnej znaleziono największy udział wspólnych fragmentów po pięć kolejnych słów wśród wszystkich takich fragmentów z pary wiadomości. W kolejnych wierszach pomijano wiadomości o podobieństwie co najmniej równym progowi. Użyto zapisanych predykcji, bez ponownego trenowania na potrzeby tego porównania.",
+    "liczba_ham_w_kazdym_wierszu": 40,
+    "falszywe_alarmy_w_kazdym_wierszu": 0,
+    "wyniki": [
+      {
+        "prog": null,
+        "pominiete_spamy": 0,
+        "wykryte_spamy": 19,
+        "spamy_w_probce": 20
+      },
+      {
+        "prog": 0.9,
+        "pominiete_spamy": 1,
+        "wykryte_spamy": 18,
+        "spamy_w_probce": 19
+      },
+      {
+        "prog": 0.8,
+        "pominiete_spamy": 4,
+        "wykryte_spamy": 15,
+        "spamy_w_probce": 16
+      },
+      {
+        "prog": 0.7,
+        "pominiete_spamy": 4,
+        "wykryte_spamy": 15,
+        "spamy_w_probce": 16
+      },
+      {
+        "prog": 0.5,
+        "pominiete_spamy": 5,
+        "wykryte_spamy": 14,
+        "spamy_w_probce": 15
+      },
+      {
+        "prog": 0.3,
+        "pominiete_spamy": 6,
+        "wykryte_spamy": 13,
+        "spamy_w_probce": 14
+      }
+    ],
+    "wniosek": "W każdej próbce pozostał ten sam niewykryty spam. Porównanie nie rozstrzyga, czy podobieństwo przesądziło o którejkolwiek predykcji."
+  },
+  "brak_rozpoznanych_cech": {
+    "walidacja": {
+      "wiadomosci": 60,
+      "bez_cech": 0,
+      "minimum_niezerowych_cech": 32
+    },
+    "cztery_proby_z_lab3": {
+      "bez_cech": 0,
+      "liczby_niezerowych_cech_w_kolejnosci_prob": [
+        13,
+        17,
+        8,
+        7
+      ]
+    },
+    "proby_z_lab4": [
+      {
+        "wejscie": "pusty tekst",
+        "niezerowe_cechy": 0,
+        "predykcja": "ham"
+      },
+      {
+        "wejscie": "same spacje",
+        "niezerowe_cechy": 0,
+        "predykcja": "ham"
+      },
+      {
+        "wejscie": "pojedyncze emoji",
+        "niezerowe_cechy": 0,
+        "predykcja": "ham"
+      }
+    ],
+    "wspolny_wynik_liczbowy_prob_z_lab4": -0.4740642346953905,
+    "prog_etykiety_spam": -0.032337781464359894
+  }
+}
