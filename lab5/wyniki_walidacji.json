@@ -1,0 +1,1958 @@
+{
+  "train_count": 600,
+  "validation_count": 200,
+  "configurations": {
+    "knn": [
+      {
+        "parameters": {
+          "k": 1,
+          "weights": "uniform"
+        },
+        "correct": 193,
+        "errors": 7,
+        "accuracy": 0.965
+      },
+      {
+        "parameters": {
+          "k": 3,
+          "weights": "uniform"
+        },
+        "correct": 193,
+        "errors": 7,
+        "accuracy": 0.965
+      },
+      {
+        "parameters": {
+          "k": 5,
+          "weights": "uniform"
+        },
+        "correct": 192,
+        "errors": 8,
+        "accuracy": 0.96
+      },
+      {
+        "parameters": {
+          "k": 9,
+          "weights": "uniform"
+        },
+        "correct": 190,
+        "errors": 10,
+        "accuracy": 0.95
+      },
+      {
+        "parameters": {
+          "k": 15,
+          "weights": "uniform"
+        },
+        "correct": 188,
+        "errors": 12,
+        "accuracy": 0.94
+      },
+      {
+        "parameters": {
+          "k": 3,
+          "weights": "distance"
+        },
+        "correct": 193,
+        "errors": 7,
+        "accuracy": 0.965
+      },
+      {
+        "parameters": {
+          "k": 5,
+          "weights": "distance"
+        },
+        "correct": 192,
+        "errors": 8,
+        "accuracy": 0.96
+      },
+      {
+        "parameters": {
+          "k": 9,
+          "weights": "distance"
+        },
+        "correct": 191,
+        "errors": 9,
+        "accuracy": 0.955
+      },
+      {
+        "parameters": {
+          "k": 15,
+          "weights": "distance"
+        },
+        "correct": 190,
+        "errors": 10,
+        "accuracy": 0.95
+      }
+    ],
+    "svm": [
+      {
+        "parameters": {
+          "C": 0.1,
+          "gamma": 0.01
+        },
+        "correct": 174,
+        "errors": 26,
+        "accuracy": 0.87
+      },
+      {
+        "parameters": {
+          "C": 0.1,
+          "gamma": 0.03
+        },
+        "correct": 175,
+        "errors": 25,
+        "accuracy": 0.875
+      },
+      {
+        "parameters": {
+          "C": 0.1,
+          "gamma": 0.1
+        },
+        "correct": 183,
+        "errors": 17,
+        "accuracy": 0.915
+      },
+      {
+        "parameters": {
+          "C": 0.1,
+          "gamma": 0.3
+        },
+        "correct": 187,
+        "errors": 13,
+        "accuracy": 0.935
+      },
+      {
+        "parameters": {
+          "C": 0.1,
+          "gamma": 1
+        },
+        "correct": 167,
+        "errors": 33,
+        "accuracy": 0.835
+      },
+      {
+        "parameters": {
+          "C": 1,
+          "gamma": 0.01
+        },
+        "correct": 183,
+        "errors": 17,
+        "accuracy": 0.915
+      },
+      {
+        "parameters": {
+          "C": 1,
+          "gamma": 0.03
+        },
+        "correct": 189,
+        "errors": 11,
+        "accuracy": 0.945
+      },
+      {
+        "parameters": {
+          "C": 1,
+          "gamma": 0.1
+        },
+        "correct": 192,
+        "errors": 8,
+        "accuracy": 0.96
+      },
+      {
+        "parameters": {
+          "C": 1,
+          "gamma": 0.3
+        },
+        "correct": 192,
+        "errors": 8,
+        "accuracy": 0.96
+      },
+      {
+        "parameters": {
+          "C": 1,
+          "gamma": 1
+        },
+        "correct": 189,
+        "errors": 11,
+        "accuracy": 0.945
+      },
+      {
+        "parameters": {
+          "C": 10,
+          "gamma": 0.01
+        },
+        "correct": 191,
+        "errors": 9,
+        "accuracy": 0.955
+      },
+      {
+        "parameters": {
+          "C": 10,
+          "gamma": 0.03
+        },
+        "correct": 192,
+        "errors": 8,
+        "accuracy": 0.96
+      },
+      {
+        "parameters": {
+          "C": 10,
+          "gamma": 0.1
+        },
+        "correct": 195,
+        "errors": 5,
+        "accuracy": 0.975
+      },
+      {
+        "parameters": {
+          "C": 10,
+          "gamma": 0.3
+        },
+        "correct": 196,
+        "errors": 4,
+        "accuracy": 0.98
+      },
+      {
+        "parameters": {
+          "C": 10,
+          "gamma": 1
+        },
+        "correct": 189,
+        "errors": 11,
+        "accuracy": 0.945
+      },
+      {
+        "parameters": {
+          "C": 100,
+          "gamma": 0.01
+        },
+        "correct": 193,
+        "errors": 7,
+        "accuracy": 0.965
+      },
+      {
+        "parameters": {
+          "C": 100,
+          "gamma": 0.03
+        },
+        "correct": 194,
+        "errors": 6,
+        "accuracy": 0.97
+      },
+      {
+        "parameters": {
+          "C": 100,
+          "gamma": 0.1
+        },
+        "correct": 195,
+        "errors": 5,
+        "accuracy": 0.975
+      },
+      {
+        "parameters": {
+          "C": 100,
+          "gamma": 0.3
+        },
+        "correct": 196,
+        "errors": 4,
+        "accuracy": 0.98
+      },
+      {
+        "parameters": {
+          "C": 100,
+          "gamma": 1
+        },
+        "correct": 189,
+        "errors": 11,
+        "accuracy": 0.945
+      }
+    ]
+  },
+  "best_configurations": {
+    "knn": {
+      "parameters": {
+        "k": 1,
+        "weights": "uniform"
+      },
+      "correct": 193,
+      "errors": 7,
+      "accuracy": 0.965
+    },
+    "svm": {
+      "parameters": {
+        "C": 10,
+        "gamma": 0.3
+      },
+      "correct": 196,
+      "errors": 4,
+      "accuracy": 0.98
+    }
+  },
+  "selection": {
+    "svm_required_correct_advantage": 5,
+    "svm_correct_advantage": 3,
+    "chosen_model": "knn"
+  },
+  "confusion_matrices": {
+    "labels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rows": "actual",
+    "columns": "predicted",
+    "knn": [
+      [
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ]
+    ],
+    "svm": [
+      [
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ]
+    ]
+  },
+  "predictions": [
+    {
+      "image_id": "digit-6380a7d3f106",
+      "image_path": "images/digit-6380a7d3f106.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-3dca758e468c",
+      "image_path": "images/digit-3dca758e468c.png",
+      "actual": 5,
+      "knn": 9,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-0c78dcbab56e",
+      "image_path": "images/digit-0c78dcbab56e.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-796a9e2982d9",
+      "image_path": "images/digit-796a9e2982d9.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-690a74cd7f72",
+      "image_path": "images/digit-690a74cd7f72.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-0d4464614291",
+      "image_path": "images/digit-0d4464614291.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-bf300ada1445",
+      "image_path": "images/digit-bf300ada1445.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-638109fe6f68",
+      "image_path": "images/digit-638109fe6f68.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-1106e4c8b9e3",
+      "image_path": "images/digit-1106e4c8b9e3.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-16f042b319a2",
+      "image_path": "images/digit-16f042b319a2.png",
+      "actual": 5,
+      "knn": 9,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-f2c49ad1210d",
+      "image_path": "images/digit-f2c49ad1210d.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-005bae409d5d",
+      "image_path": "images/digit-005bae409d5d.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-6f0eaef455a8",
+      "image_path": "images/digit-6f0eaef455a8.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-5d9e5248e0d2",
+      "image_path": "images/digit-5d9e5248e0d2.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-8fa8e57e1083",
+      "image_path": "images/digit-8fa8e57e1083.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-5f42b529c6ee",
+      "image_path": "images/digit-5f42b529c6ee.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-466e79d5cc19",
+      "image_path": "images/digit-466e79d5cc19.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-2b6750432cf5",
+      "image_path": "images/digit-2b6750432cf5.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-0a3afea68704",
+      "image_path": "images/digit-0a3afea68704.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-e768f008560e",
+      "image_path": "images/digit-e768f008560e.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-be5445cf3686",
+      "image_path": "images/digit-be5445cf3686.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-ca256d59926c",
+      "image_path": "images/digit-ca256d59926c.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-1851f86a554b",
+      "image_path": "images/digit-1851f86a554b.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-9e1b4763ab9e",
+      "image_path": "images/digit-9e1b4763ab9e.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-02eee77f1ebe",
+      "image_path": "images/digit-02eee77f1ebe.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-aa38f1bbef07",
+      "image_path": "images/digit-aa38f1bbef07.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-4a049de62b63",
+      "image_path": "images/digit-4a049de62b63.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-747e103b4e8c",
+      "image_path": "images/digit-747e103b4e8c.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-831c04621b45",
+      "image_path": "images/digit-831c04621b45.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-d60a7409925e",
+      "image_path": "images/digit-d60a7409925e.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-3105db06a256",
+      "image_path": "images/digit-3105db06a256.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-9da67c87c615",
+      "image_path": "images/digit-9da67c87c615.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-c204fe4ef08f",
+      "image_path": "images/digit-c204fe4ef08f.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-e689b4ea3e8e",
+      "image_path": "images/digit-e689b4ea3e8e.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-c4cd5e119d87",
+      "image_path": "images/digit-c4cd5e119d87.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-6f6f6a9dd8a0",
+      "image_path": "images/digit-6f6f6a9dd8a0.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-fe625a685f98",
+      "image_path": "images/digit-fe625a685f98.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-d9c9a1ea714d",
+      "image_path": "images/digit-d9c9a1ea714d.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-4d3f03af6ffe",
+      "image_path": "images/digit-4d3f03af6ffe.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-631cfc916100",
+      "image_path": "images/digit-631cfc916100.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-2e2a34f2d45a",
+      "image_path": "images/digit-2e2a34f2d45a.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-f0586310e49c",
+      "image_path": "images/digit-f0586310e49c.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-00d111990305",
+      "image_path": "images/digit-00d111990305.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-cccec59fdbde",
+      "image_path": "images/digit-cccec59fdbde.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-bff8d13b254c",
+      "image_path": "images/digit-bff8d13b254c.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-f3bbd5ca7b32",
+      "image_path": "images/digit-f3bbd5ca7b32.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-70808070a56a",
+      "image_path": "images/digit-70808070a56a.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-03c369a7d7d9",
+      "image_path": "images/digit-03c369a7d7d9.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-3cf3d4a52fa9",
+      "image_path": "images/digit-3cf3d4a52fa9.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-fad70136cba4",
+      "image_path": "images/digit-fad70136cba4.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-09435dfabf79",
+      "image_path": "images/digit-09435dfabf79.png",
+      "actual": 1,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-f66e49fce54a",
+      "image_path": "images/digit-f66e49fce54a.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-027bfc908e7b",
+      "image_path": "images/digit-027bfc908e7b.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-53d965debb52",
+      "image_path": "images/digit-53d965debb52.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-174ced6c7a7b",
+      "image_path": "images/digit-174ced6c7a7b.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-7c366b585e1e",
+      "image_path": "images/digit-7c366b585e1e.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-80c8c5ea64fb",
+      "image_path": "images/digit-80c8c5ea64fb.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-b60ce99c1bb2",
+      "image_path": "images/digit-b60ce99c1bb2.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-cca009e23714",
+      "image_path": "images/digit-cca009e23714.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-b687acd4ce3c",
+      "image_path": "images/digit-b687acd4ce3c.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-fc16184c8245",
+      "image_path": "images/digit-fc16184c8245.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-eeb0f53747b5",
+      "image_path": "images/digit-eeb0f53747b5.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-c8b78c0b0c73",
+      "image_path": "images/digit-c8b78c0b0c73.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-a38478437650",
+      "image_path": "images/digit-a38478437650.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-03854b31227c",
+      "image_path": "images/digit-03854b31227c.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-9981d88c85c6",
+      "image_path": "images/digit-9981d88c85c6.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-2f734b421fe1",
+      "image_path": "images/digit-2f734b421fe1.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-ebfc33bc6870",
+      "image_path": "images/digit-ebfc33bc6870.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-b22c9b1d6444",
+      "image_path": "images/digit-b22c9b1d6444.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-9f7ccea71cdd",
+      "image_path": "images/digit-9f7ccea71cdd.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-78cd5a51706d",
+      "image_path": "images/digit-78cd5a51706d.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-d42a43f179a8",
+      "image_path": "images/digit-d42a43f179a8.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-05f892c7bd09",
+      "image_path": "images/digit-05f892c7bd09.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-96fe43213cd3",
+      "image_path": "images/digit-96fe43213cd3.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-6a4384da65a0",
+      "image_path": "images/digit-6a4384da65a0.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-0918234cfb0a",
+      "image_path": "images/digit-0918234cfb0a.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-956eb2b18184",
+      "image_path": "images/digit-956eb2b18184.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-482b447dae2f",
+      "image_path": "images/digit-482b447dae2f.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-438b040c7136",
+      "image_path": "images/digit-438b040c7136.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-ac334bc9d4d3",
+      "image_path": "images/digit-ac334bc9d4d3.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-33eaa473b4b1",
+      "image_path": "images/digit-33eaa473b4b1.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-7f35fa4f396d",
+      "image_path": "images/digit-7f35fa4f396d.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-24efd64d6d8f",
+      "image_path": "images/digit-24efd64d6d8f.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-a0ff43ad9276",
+      "image_path": "images/digit-a0ff43ad9276.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-036922893bb3",
+      "image_path": "images/digit-036922893bb3.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-bada03710022",
+      "image_path": "images/digit-bada03710022.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-29cf226034c7",
+      "image_path": "images/digit-29cf226034c7.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-adc021bc646b",
+      "image_path": "images/digit-adc021bc646b.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-e2e28d5afb6b",
+      "image_path": "images/digit-e2e28d5afb6b.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-958a7b2c2ff2",
+      "image_path": "images/digit-958a7b2c2ff2.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-f8c24f45381b",
+      "image_path": "images/digit-f8c24f45381b.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-e93a2858aba2",
+      "image_path": "images/digit-e93a2858aba2.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-5b7bdd3fbc4a",
+      "image_path": "images/digit-5b7bdd3fbc4a.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-e856e365a072",
+      "image_path": "images/digit-e856e365a072.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-63176912c026",
+      "image_path": "images/digit-63176912c026.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-278eea788c42",
+      "image_path": "images/digit-278eea788c42.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-6a79d24be410",
+      "image_path": "images/digit-6a79d24be410.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-b9cc517dce23",
+      "image_path": "images/digit-b9cc517dce23.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-48eb62559fe6",
+      "image_path": "images/digit-48eb62559fe6.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-c10007591308",
+      "image_path": "images/digit-c10007591308.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-29de79428916",
+      "image_path": "images/digit-29de79428916.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-587a2e844a19",
+      "image_path": "images/digit-587a2e844a19.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-95f1cef29822",
+      "image_path": "images/digit-95f1cef29822.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-65af29be85b3",
+      "image_path": "images/digit-65af29be85b3.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-3a7b58aeb30d",
+      "image_path": "images/digit-3a7b58aeb30d.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-9a6fafb6de6f",
+      "image_path": "images/digit-9a6fafb6de6f.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-72d4869a2a12",
+      "image_path": "images/digit-72d4869a2a12.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-04b6941733f2",
+      "image_path": "images/digit-04b6941733f2.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-dc13b213718a",
+      "image_path": "images/digit-dc13b213718a.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-7f225a2c2a16",
+      "image_path": "images/digit-7f225a2c2a16.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-040621360b6c",
+      "image_path": "images/digit-040621360b6c.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-356bbdc6f5e8",
+      "image_path": "images/digit-356bbdc6f5e8.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-0f15306009ee",
+      "image_path": "images/digit-0f15306009ee.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-da8b9e136939",
+      "image_path": "images/digit-da8b9e136939.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-ad47b5beda86",
+      "image_path": "images/digit-ad47b5beda86.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-2ed01ddf8c3b",
+      "image_path": "images/digit-2ed01ddf8c3b.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-e16acdb9ea50",
+      "image_path": "images/digit-e16acdb9ea50.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-af5de2702160",
+      "image_path": "images/digit-af5de2702160.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-f575dcae222a",
+      "image_path": "images/digit-f575dcae222a.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-c8f1e5e0725b",
+      "image_path": "images/digit-c8f1e5e0725b.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-e8e3eae61f3d",
+      "image_path": "images/digit-e8e3eae61f3d.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-34a2fd958fc2",
+      "image_path": "images/digit-34a2fd958fc2.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-cb75799d9d3f",
+      "image_path": "images/digit-cb75799d9d3f.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-061e49b7af84",
+      "image_path": "images/digit-061e49b7af84.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-8eb7a51a7782",
+      "image_path": "images/digit-8eb7a51a7782.png",
+      "actual": 5,
+      "knn": 9,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-3f113de0999d",
+      "image_path": "images/digit-3f113de0999d.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-fccfe7f6761a",
+      "image_path": "images/digit-fccfe7f6761a.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-651f49db3d48",
+      "image_path": "images/digit-651f49db3d48.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-de88d607c4d8",
+      "image_path": "images/digit-de88d607c4d8.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-1447906d7c8b",
+      "image_path": "images/digit-1447906d7c8b.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-a7169da61903",
+      "image_path": "images/digit-a7169da61903.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-e356f756e26b",
+      "image_path": "images/digit-e356f756e26b.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-cdb0b7ac4fde",
+      "image_path": "images/digit-cdb0b7ac4fde.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-fac31eb99331",
+      "image_path": "images/digit-fac31eb99331.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-051870b7be89",
+      "image_path": "images/digit-051870b7be89.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-6c248407ce94",
+      "image_path": "images/digit-6c248407ce94.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-59f038b906f9",
+      "image_path": "images/digit-59f038b906f9.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-3e7ab987b11d",
+      "image_path": "images/digit-3e7ab987b11d.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-4372983ea6ed",
+      "image_path": "images/digit-4372983ea6ed.png",
+      "actual": 8,
+      "knn": 1,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-e02caf99f58a",
+      "image_path": "images/digit-e02caf99f58a.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-219eb87d6769",
+      "image_path": "images/digit-219eb87d6769.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-fa0fd2311504",
+      "image_path": "images/digit-fa0fd2311504.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-b945a2ba0ed3",
+      "image_path": "images/digit-b945a2ba0ed3.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-00c1bc922ec1",
+      "image_path": "images/digit-00c1bc922ec1.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-e415915c969e",
+      "image_path": "images/digit-e415915c969e.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-343cb2674bd4",
+      "image_path": "images/digit-343cb2674bd4.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-1ebd53c89668",
+      "image_path": "images/digit-1ebd53c89668.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-d3049eadc41a",
+      "image_path": "images/digit-d3049eadc41a.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-b942eacd14de",
+      "image_path": "images/digit-b942eacd14de.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-6b1bac5df1e4",
+      "image_path": "images/digit-6b1bac5df1e4.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-6464a18c1883",
+      "image_path": "images/digit-6464a18c1883.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-3fd0b9cef259",
+      "image_path": "images/digit-3fd0b9cef259.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-da977ea1b6bf",
+      "image_path": "images/digit-da977ea1b6bf.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-4f43d62f00fd",
+      "image_path": "images/digit-4f43d62f00fd.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-139260d49bde",
+      "image_path": "images/digit-139260d49bde.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-fa88f4c8aa18",
+      "image_path": "images/digit-fa88f4c8aa18.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-eb88a47ffa2c",
+      "image_path": "images/digit-eb88a47ffa2c.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-407db70b31db",
+      "image_path": "images/digit-407db70b31db.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-8f06f1bfc4f7",
+      "image_path": "images/digit-8f06f1bfc4f7.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-8bde3b350de6",
+      "image_path": "images/digit-8bde3b350de6.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-e17e62e110bf",
+      "image_path": "images/digit-e17e62e110bf.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-f2fcf834eaa6",
+      "image_path": "images/digit-f2fcf834eaa6.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-c8b5309f4ba0",
+      "image_path": "images/digit-c8b5309f4ba0.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-679c851330d9",
+      "image_path": "images/digit-679c851330d9.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-d6ff6785d0a2",
+      "image_path": "images/digit-d6ff6785d0a2.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-0ef8ed9c1845",
+      "image_path": "images/digit-0ef8ed9c1845.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-fd82a821ce3b",
+      "image_path": "images/digit-fd82a821ce3b.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-147bbe692dd3",
+      "image_path": "images/digit-147bbe692dd3.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-a59e0e0b2f79",
+      "image_path": "images/digit-a59e0e0b2f79.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-f2dea0b833a3",
+      "image_path": "images/digit-f2dea0b833a3.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-b60516145807",
+      "image_path": "images/digit-b60516145807.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-553a106ffe82",
+      "image_path": "images/digit-553a106ffe82.png",
+      "actual": 6,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-eb8e22123dea",
+      "image_path": "images/digit-eb8e22123dea.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-d1a4e13969f4",
+      "image_path": "images/digit-d1a4e13969f4.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-93b85988c4af",
+      "image_path": "images/digit-93b85988c4af.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-948863ed04b3",
+      "image_path": "images/digit-948863ed04b3.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-4bf5dd1009fc",
+      "image_path": "images/digit-4bf5dd1009fc.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-25c219706fb8",
+      "image_path": "images/digit-25c219706fb8.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-44feb319be41",
+      "image_path": "images/digit-44feb319be41.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-759c0be23b3e",
+      "image_path": "images/digit-759c0be23b3e.png",
+      "actual": 5,
+      "knn": 9,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-a4b58311cdc3",
+      "image_path": "images/digit-a4b58311cdc3.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-562fe176eb87",
+      "image_path": "images/digit-562fe176eb87.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-eb699b30be8a",
+      "image_path": "images/digit-eb699b30be8a.png",
+      "actual": 5,
+      "knn": 5,
+      "svm": 5
+    },
+    {
+      "image_id": "digit-22b8fc3daf5b",
+      "image_path": "images/digit-22b8fc3daf5b.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-2fc2ff4e0a9c",
+      "image_path": "images/digit-2fc2ff4e0a9c.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-2e0a1239490c",
+      "image_path": "images/digit-2e0a1239490c.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-74cb548ad519",
+      "image_path": "images/digit-74cb548ad519.png",
+      "actual": 8,
+      "knn": 8,
+      "svm": 8
+    },
+    {
+      "image_id": "digit-a23a21a0aaca",
+      "image_path": "images/digit-a23a21a0aaca.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-f26d7c987ab1",
+      "image_path": "images/digit-f26d7c987ab1.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-28979f464094",
+      "image_path": "images/digit-28979f464094.png",
+      "actual": 0,
+      "knn": 0,
+      "svm": 0
+    },
+    {
+      "image_id": "digit-4b406cc8407c",
+      "image_path": "images/digit-4b406cc8407c.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-56d8b7d6ee25",
+      "image_path": "images/digit-56d8b7d6ee25.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    },
+    {
+      "image_id": "digit-0bb8d67eafd6",
+      "image_path": "images/digit-0bb8d67eafd6.png",
+      "actual": 3,
+      "knn": 3,
+      "svm": 3
+    },
+    {
+      "image_id": "digit-3e63ae2df6bd",
+      "image_path": "images/digit-3e63ae2df6bd.png",
+      "actual": 2,
+      "knn": 2,
+      "svm": 2
+    },
+    {
+      "image_id": "digit-778f551dcde2",
+      "image_path": "images/digit-778f551dcde2.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-35dbf621c330",
+      "image_path": "images/digit-35dbf621c330.png",
+      "actual": 7,
+      "knn": 7,
+      "svm": 7
+    },
+    {
+      "image_id": "digit-5f3cab9e75d2",
+      "image_path": "images/digit-5f3cab9e75d2.png",
+      "actual": 4,
+      "knn": 4,
+      "svm": 4
+    },
+    {
+      "image_id": "digit-542e2b56f1d7",
+      "image_path": "images/digit-542e2b56f1d7.png",
+      "actual": 4,
+      "knn": 6,
+      "svm": 6
+    },
+    {
+      "image_id": "digit-0ff4c79426f6",
+      "image_path": "images/digit-0ff4c79426f6.png",
+      "actual": 1,
+      "knn": 1,
+      "svm": 1
+    },
+    {
+      "image_id": "digit-ac6ea2065146",
+      "image_path": "images/digit-ac6ea2065146.png",
+      "actual": 9,
+      "knn": 9,
+      "svm": 9
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Zależności bezpośrednie
+Pillow==13.0.0
+scikit-learn==1.7.2
+joblib==1.6.0
+
+# Zależności pośrednie z odtworzonego środowiska
+cloudpickle==3.1.3
+numpy==2.5.5
+scipy==1.18.1
+threadpoolctl==3.8.0
