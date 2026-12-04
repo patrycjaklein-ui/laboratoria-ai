@@ -1,0 +1,36 @@
+{
+  "model": "linear_svm",
+  "threshold": -0.032337781464359894,
+  "score_method": "decision_function",
+  "trials": [
+    {
+      "text": "Hi, can we meet tomorrow at 10 to discuss our project?",
+      "expected_label": "ham",
+      "predicted_label": "ham",
+      "interpretation": "Prośba o spotkanie otrzymała wynik poniżej progu, zgodnie z oczekiwaniem.",
+      "score": -0.2641767632444751
+    },
+    {
+      "text": "Congratulations! You won a free vacation. Click here to claim your prize now!",
+      "expected_label": "spam",
+      "predicted_label": "spam",
+      "interpretation": "Wiadomość o wygranej otrzymała wynik powyżej progu, zgodnie z oczekiwaniem.",
+      "score": 0.0636876084290513
+    },
+    {
+      "text": "Are you free tomorrow for a meeting?",
+      "expected_label": "ham",
+      "predicted_label": "spam",
+      "interpretation": "Zwykłe pytanie o dostępność przekroczyło próg. To fałszywy alarm.",
+      "score": -0.02201106334506625
+    },
+    {
+      "text": "Are you available tomorrow for a meeting?",
+      "expected_label": "ham",
+      "predicted_label": "ham",
+      "interpretation": "Po zamianie free na available wynik spadł poniżej progu. Zamiana zmienia cechy pojedynczych słów i sąsiednich bigramów.",
+      "score": -0.07555922817313915
+    }
+  ],
+  "model_sha256": "829d8cc37f85cd7b901152321d336f23a3411377eeb36fb165c84c04d36ffd97"
+}

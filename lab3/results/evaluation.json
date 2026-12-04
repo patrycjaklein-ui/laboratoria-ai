@@ -1,0 +1,30 @@
+{
+  "model": "linear_svm",
+  "threshold": -0.032337781464359894,
+  "score_method": "decision_function",
+  "validation_sha256": "9f760885b9997063fd2a828acc961003acdb1e52569da9f37689ddef11dcf92f",
+  "messages": 60,
+  "spam_precision": 1.0,
+  "spam_recall": 0.95,
+  "spam_f1": 0.9743589743589743,
+  "confusion_matrix": {
+    "label_order": [
+      "ham",
+      "spam"
+    ],
+    "rows_actual_columns_predicted": [
+      [
+        40,
+        0
+      ],
+      [
+        1,
+        19
+      ]
+    ],
+    "true_negatives": 40,
+    "false_positives": 0,
+    "false_negatives": 1,
+    "true_positives": 19
+  }
+}
